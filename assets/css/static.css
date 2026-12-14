@@ -1,0 +1,2 @@
+.st-toast{position:fixed;right:20px;bottom:20px;z-index:99999;max-width:320px;background:#222;color:#fff;padding:14px 18px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.wpb_animate_when_almost_visible{opacity:1!important}}
